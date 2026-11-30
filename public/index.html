@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator Service</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="calculator-card" aria-label="Calculator">
+        <header class="card-header">
+          <div>
+            <p class="eyebrow">calculator-service</p>
+            <h1>Calculator</h1>
+          </div>
+          <span class="status-pill" id="mode-pill">Node Engine</span>
+        </header>
+
+        <div class="display-panel" aria-live="polite">
+          <div class="expression-line" id="expression-display"></div>
+          <div class="value-line" id="value-display">0</div>
+          <div class="error-line" id="error-display" role="alert"></div>
+        </div>
+
+        <div class="keypad" role="group" aria-label="Calculator keypad">
+          <button type="button" class="key key-util" data-action="clear" aria-label="Clear">C</button>
+          <button type="button" class="key key-util" data-action="backspace" aria-label="Backspace">⌫</button>
+          <button type="button" class="key key-op" data-op="power" aria-label="Power">xʸ</button>
+          <button type="button" class="key key-op" data-op="divide" aria-label="Divide">÷</button>
+
+          <button type="button" class="key" data-digit="7">7</button>
+          <button type="button" class="key" data-digit="8">8</button>
+          <button type="button" class="key" data-digit="9">9</button>
+          <button type="button" class="key key-op" data-op="multiply" aria-label="Multiply">×</button>
+
+          <button type="button" class="key" data-digit="4">4</button>
+          <button type="button" class="key" data-digit="5">5</button>
+          <button type="button" class="key" data-digit="6">6</button>
+          <button type="button" class="key key-op" data-op="subtract" aria-label="Subtract">−</button>
+
+          <button type="button" class="key" data-digit="1">1</button>
+          <button type="button" class="key" data-digit="2">2</button>
+          <button type="button" class="key" data-digit="3">3</button>
+          <button type="button" class="key key-op" data-op="add" aria-label="Add">+</button>
+
+          <button type="button" class="key key-util" data-action="sign" aria-label="Toggle sign">±</button>
+          <button type="button" class="key" data-digit="0">0</button>
+          <button type="button" class="key" data-action="decimal" aria-label="Decimal point">.</button>
+          <button type="button" class="key key-equals" data-action="equals" aria-label="Equals">=</button>
+        </div>
+
+        <footer class="keyboard-hint">
+          Keyboard supported: <code>0–9</code>, <code>+</code>, <code>-</code>, <code>*</code>, <code>/</code>, <code>^</code>, <code>Enter</code>, <code>Backspace</code>, <code>Esc</code>
+        </footer>
+      </section>
+
+      <aside class="history-card" aria-label="Calculation history">
+        <div class="history-header">
+          <h2>History</h2>
+          <button type="button" class="clear-history-btn" id="clear-history">Clear</button>
+        </div>
+        <ul class="history-list" id="history-list">
+          <li class="history-empty">No calculations yet.</li>
+        </ul>
+      </aside>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
