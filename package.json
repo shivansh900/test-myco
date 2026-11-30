@@ -4,6 +4,7 @@
   "description": "Basic arithmetic calculation engine",
   "main": "src/calculator.js",
   "scripts": {
-    "test": "node test/calculator.test.js"
+    "start": "node server.js",
+    "test": "node test/calculator.test.js && node test/server.test.js"
   }
 }
